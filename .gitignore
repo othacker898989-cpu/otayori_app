@@ -1,0 +1,17 @@
+﻿node_modules/
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+*.log
+
+.firebase/
+functions/lib/
+functions/node_modules/
+
+.env
+.env.*
+functions/.env
+functions/.env.*
